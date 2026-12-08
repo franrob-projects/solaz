@@ -2,7 +2,7 @@ import type React from "react";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { asset } from "@/lib/config";
-import { localePath, type Locale } from "@/lib/i18n";
+import { getSite, localePath, type Locale } from "@/lib/i18n";
 
 const MARK = "[[CLIENT TO CONFIRM]]";
 
@@ -78,7 +78,7 @@ export function PageHero({
       <div className="inner">
         {crumb && (
           <p className="crumb">
-            <Link href={localePath(locale, "/")}>{locale === "es" ? "Start" : "Home"}</Link>
+            <Link href={localePath(locale, "/")}>{getSite(locale).ui.home}</Link>
             <span aria-hidden="true"> / </span>
             {crumb}
           </p>
