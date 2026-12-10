@@ -8,11 +8,11 @@ function walk(dir) {
     else if (entry.name.endsWith(".html")) {
       const rel = full.split(path.sep).join("/");
       if (!/\/es\//.test(`/${rel}`)) continue;
-      const html = fs.readFileSync(full, "utf8").replace("<html lang=\"en\"", "<html lang=\"de\"");
+      const html = fs.readFileSync(full, "utf8").replace("<html lang=\"en\"", "<html lang=\"es\"");
       fs.writeFileSync(full, html);
     }
   }
 }
 
 walk("out");
-console.log("Set lang=de on German HTML files");
+console.log("Set lang=es on Spanish HTML files");
