@@ -30,8 +30,11 @@ export function Chrome({ children }: { children: React.ReactNode }) {
   const locale = useLocale();
   return (
     <>
+      <a className="skip-link" href="#main">
+        {getSite(locale).ui.skipToContent}
+      </a>
       <Header locale={locale} />
-      <main id="main">{children}</main>
+      <main id="main" tabIndex={-1}>{children}</main>
       <CtaBand locale={locale} />
       <Footer locale={locale} />
     </>

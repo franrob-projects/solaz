@@ -146,7 +146,8 @@
     "seeRefurbishment": "Ver el servicio de reparación",
     "requestSpares": "Pedir recambios para tu equipo Solaz",
     "requestQuoteShort": "Pedir presupuesto",
-    "languageLabel": "Idioma"
+    "languageLabel": "Idioma",
+    "skipToContent": "Saltar al contenido"
   },
   "form": {
     "title": "Pedir presupuesto",

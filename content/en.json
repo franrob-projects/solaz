@@ -146,7 +146,8 @@
     "seeRefurbishment": "See the refurbishment service",
     "requestSpares": "Request spares for your Solaz cooler",
     "requestQuoteShort": "Pedir presupuesto",
-    "languageLabel": "Language"
+    "languageLabel": "Language",
+    "skipToContent": "Skip to content"
   },
   "form": {
     "title": "Request a quote · Presupuesto",

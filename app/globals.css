@@ -43,6 +43,21 @@ h1, h2, h3, .stat strong, .form-title, .success h2, .pcard h3, .fin-card h3, .ro
   border: 0;
 }
 
+.skip-link {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 1000;
+  padding: 10px 16px;
+  background: var(--ink);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  transform: translateY(-200%);
+}
+.skip-link:focus { transform: none; }
+#main:focus { outline: none; }
+
 .confirm {
   background: #ffe08a;
   color: #1a1200;
