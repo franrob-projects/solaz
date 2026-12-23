@@ -692,22 +692,22 @@
     "aftermarket": {
       "meta": {
         "title": "Spares",
-        "description": "Complete Solaz legacy coolers going back over 50 years, plus replacement parts for Solaz air blast and shell and tube coolers."
+        "description": "Complete legacy Solaz systems over 15 years old, plus replacement parts for Solaz collectors and hot water storage tanks."
       },
       "crumb": "Spares",
       "title": "Spares",
-      "lede": "Complete Solaz ‘legacy’ coolers going back over 50 years, plus replacement parts for Solaz air blast and shell and tube coolers.",
+      "lede": "Complete Solaz ‘legacy’ systems over 15 years old, plus replacement parts for Solaz collectors and hot water storage tanks.",
       "sparesKicker": "01 / Spares",
-      "sparesTitle": "Replacement parts for Solaz coolers",
+      "sparesTitle": "Replacement parts for Solaz equipment",
       "sparesImage": "/images/spares.webp",
-      "sparesAlt": "Gaskets, flanges and plugs for Solaz coolers",
+      "sparesAlt": "Gaskets, flanges and plugs for Solaz equipment",
       "spares": [
-        "Complete Solaz ‘legacy’ coolers going back over 50 years",
-        "Replacement tubeblocks for Solaz air blast coolers",
-        "Replacement tubestack, bonnet and shell assemblies for Solaz shell and tube coolers",
-        "Complete fan and motor assemblies, motors, impellers, bearings and drive belts",
-        "Header gaskets, header plugs and washers",
-        "Shell and tube cooler gaskets and seal kits"
+        "Complete Solaz ‘legacy’ systems over 15 years old",
+        "Replacement collectors for Solaz installations",
+        "Replacement storage tanks, coils and jackets for Solaz equipment",
+        "Complete pump stations, pumps, expansion vessels and valves",
+        "Gaskets, plugs and washers",
+        "Storage tank gaskets and seal kits"
       ],
       "serviceKicker": "02 / Servicing",
       "serviceTitle": "Keeping older equipment running",
