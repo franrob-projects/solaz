@@ -841,10 +841,10 @@
     "refurbishment": {
       "meta": {
         "title": "Maintenance",
-        "description": "From air cooled heat exchangers to seal system coolers, Solaz services and repairs all system types at its Málaga factory during plant shutdowns."
+        "description": "From solar collectors to heat pumps, Solaz services and repairs all types of equipment at its Málaga factory."
       },
       "crumb": "Maintenance",
-      "title": "From air cooled heat pumps to seal system coolers, we service and repair all cooler types",
+      "title": "From collectors to heat pumps, we service and repair all types of equipment",
       "lede": "When the plant is shut down, we transport the equipment to our factory in Málaga for a full damage, root cause, quality and compliance assessment, with a recommendation report.",
       "processKicker": "01 / Process",
       "processTitle": "How a refurbishment works",
@@ -901,7 +901,7 @@
       ],
       "supportKicker": "04 / Site support",
       "supportTitle": "Before, during and after a shutdown",
-      "supportDeck": "We work in highly regulated industries such as oil and gas, energy, water, petrochemical and other industrial applications.",
+      "supportDeck": "We work for hotels, homes, leisure centres, agrifood and industry.",
       "support": [
         {
           "code": "S.01",
