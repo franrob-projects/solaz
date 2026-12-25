@@ -144,7 +144,7 @@
     "readPolicy": "Read the policy",
     "seeManufacturing": "See manufacturing",
     "seeRefurbishment": "See the refurbishment service",
-    "requestSpares": "Request spares for your Solaz cooler",
+    "requestSpares": "Request spares for your Solaz system",
     "requestQuoteShort": "Pedir presupuesto",
     "languageLabel": "Language",
     "skipToContent": "Skip to content"
@@ -316,7 +316,7 @@
         {
           "title": "Buffer and hot water tanks",
           "image": "/images/plate-tank.webp",
-          "alt": "Leisure centres wire-wound coolers",
+          "alt": "Buffer tank for leisure centres",
           "href": "/automotive/",
           "bullets": [
             "Stainless steel inner vessel",
@@ -826,15 +826,15 @@
       "photos": [
         {
           "image": "/images/automotive-spec-2.webp",
-          "alt": "Wire fin tube detail"
+          "alt": "Heat exchanger coil detail"
         },
         {
           "image": "/images/plate-tank.webp",
-          "alt": "Leisure centres cooler assembly"
+          "alt": "Leisure centre storage tank assembly"
         },
         {
           "image": "/images/automotive-spec-4.webp",
-          "alt": "Formed automotive cooler tube"
+          "alt": "Formed storage tank"
         }
       ]
     },
