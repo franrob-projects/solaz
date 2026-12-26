@@ -433,9 +433,9 @@
         {
           "id": "p01",
           "code": "P.01",
-          "index": "Air cooled",
+          "index": "Solar thermal",
           "title": "Solar thermal collectors",
-          "deck": "Fully bespoke air coolers designed to suit client specifications.",
+          "deck": "Fully bespoke collectors designed to suit client specifications.",
           "image": "/images/plate-collector.webp",
           "alt": "Solar thermal collectors",
           "caption": "Fig. 1: Solar thermal collectors · REF P.01",
@@ -643,20 +643,20 @@
           "code": "P.09",
           "index": "Spares",
           "title": "Spares",
-          "deck": "Complete Solaz ‘legacy’ coolers going back over 50 years, plus replacement parts.",
+          "deck": "Complete legacy Solaz systems over 15 years old, plus replacement parts.",
           "image": "/images/spares.webp",
-          "alt": "Replacement parts for Solaz coolers",
+          "alt": "Replacement parts for Solaz systems",
           "caption": "Fig. 9: Spares · REF P.09",
           "chips": [
             "Legacy",
             "OEM parts"
           ],
           "bullets": [
-            "Replacement tubeblocks for Solaz air blast coolers",
-            "Replacement tubestack, bonnet and shell assemblies for Solaz shell and tube coolers",
-            "Complete fan and motor assemblies, motors, impellers, bearings and drive belts",
-            "Header gaskets, header plugs and washers",
-            "Shell and tube cooler gaskets and seal kits"
+            "Replacement collectors for Solaz installations",
+            "Replacement tanks, coils and jackets for Solaz systems",
+            "Complete pump stations, pumps, expansion vessels and valves",
+            "Gaskets, plugs and washers",
+            "Gaskets and seal kits for storage tanks"
           ],
           "quote": null,
           "application": "",
