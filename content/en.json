@@ -504,7 +504,7 @@
             "Works with Solaz heat pumps",
             "Designed to meet size and weight constraints",
             "Like for like replacement equipment can be supplied",
-            "Hydraulic oil, water, steam condenser and compressor coolers"
+            "Hot water, space heating and heat recovery"
           ],
           "quote": "Request a quote for this product",
           "application": "Hybrid PV-T panels",
@@ -513,76 +513,76 @@
         {
           "id": "p04",
           "code": "P.04",
-          "index": "Bearing coolers",
-          "title": "Bearing coolers",
-          "deck": "A design service to create a cooler for your thermal duty and installation, in CS, SS, duplex SS, copper, CuNi, brass or aluminium. Plain inserted tube, twisted or coiled finned tube, or multiple coils.",
+          "index": "Heat recovery units",
+          "title": "Heat recovery units",
+          "deck": "A design service to create the right unit for your thermal demand and installation, in carbon steel, stainless steel, copper or aluminium.",
           "image": "/images/turbo-machinery.webp",
-          "alt": "Bearing coolers",
-          "caption": "Fig. 4: Bearing coolers · REF P.04",
+          "alt": "Heat recovery units",
+          "caption": "Fig. 4: Heat recovery units · REF P.04",
           "chips": [
             "Bespoke"
           ],
           "bullets": [
-            "Gearbox coolers",
-            "Flue gas waste heat recovery",
-            "Hydraulic line coolers",
+            "Flue gas heat recovery",
+            "Waste heat recovery",
+            "In-line heat exchangers",
             "Air heaters",
-            "Anywhere fluid or air cooling or heating is needed"
+            "Anywhere fluid or air heating or cooling is needed"
           ],
           "quote": "Request a quote for this product",
-          "application": "Bearing coolers",
+          "application": "Heat recovery units",
           "extra": null
         },
         {
           "id": "p05",
           "code": "P.05",
-          "index": "Turbo machinery cooling",
-          "title": "Turbo machinery cooling",
-          "deck": "Project-specific design solutions for gas turbine, pump and compressor packages.",
+          "index": "Industrial systems",
+          "title": "Industrial systems",
+          "deck": "Bespoke solutions for industrial processes.",
           "image": "/images/bearing-coolers.webp",
-          "alt": "Turbo machinery cooling",
-          "caption": "Fig. 5: Turbo machinery cooling · REF P.05",
+          "alt": "Industrial systems",
+          "caption": "Fig. 5: Industrial systems · REF P.05",
           "chips": [
-            "Gas turbine",
-            "Compressor"
+            "Process",
+            "Industry"
           ],
           "bullets": [
-            "Gas turbines: lube oil, synthetic oil, seal / purge air, combustion air inlet chiller",
-            "Pumps: lube oil, working oil and mechanical seal barrier fluid cooling",
-            "Compressors: lube oil, jacket water, intercoolers, aftercoolers",
-            "Services can be combined to minimise plot area",
-            "Materials of construction to match service and climatic demands",
+            "Process hot water for cleaning and washing",
+            "Boiler feed water preheating",
+            "Heating for warehouses and workshops",
+            "Services can be combined to save space",
+            "Materials matched to service and climate",
             "Service redundancy if required",
             "Low noise solutions available",
-            "Pump coolers and oil coolers"
+            "Heat pumps and heat exchangers"
           ],
           "quote": "Request a quote for this product",
-          "application": "Turbo machinery cooling",
+          "application": "Industrial systems",
           "extra": null
         },
         {
           "id": "p06",
           "code": "P.06",
-          "index": "Seal coolers",
-          "title": "Seal coolers",
+          "index": "Swimming pool heat exchangers",
+          "title": "Swimming pool heat exchangers",
           "deck": "Bespoke designs to clients’ thermal and mechanical requirements.",
           "image": "/images/seal-coolers.webp",
-          "alt": "Seal coolers",
-          "caption": "Fig. 6: Seal coolers · REF P.06",
+          "alt": "Swimming pool heat exchangers",
+          "caption": "Fig. 6: Swimming pool heat exchangers · REF P.06",
           "chips": [
             "Bespoke"
           ],
           "bullets": [
             "Bespoke designs to clients’ thermal and mechanical requirements",
-            "Natural convection (straight tube or coil) and air blast options",
-            "Pressure parts in stainless steel 316/L, duplex and super duplex stainless steel",
-            "External extended surfaces: aluminium ribbon type, stainless steel, duplex or super duplex wire loop type",
-            "Direct drive electric motors (ABB, Siemens, WEG, CEMP) to IEC Ex and NEMA standards",
-            "In-house machining, coded welding, RT, UT, MPI and DP with PMI, painting, hydraulic testing and flushing",
-            "ASME VIII with U stamp, CE/UKCA marked, with approvals such as CRN (Canada) and DOSH (Malaysia) as required"
+            "Natural and forced convection options",
+            "Pressure parts in stainless steel 316/L, duplex and super duplex",
+            "External surfaces in aluminium or stainless steel",
+            "Direct drive electric motors to IEC Ex and NEMA standards",
+            "In-house machining, coded welding, non-destructive testing, painting, hydraulic testing and flushing",
+            "ASME VIII with U stamp and CE marking, with further approvals as required"
           ],
           "quote": "Request a quote for this product",
-          "application": "Seal coolers",
+          "application": "Swimming pool heat exchangers",
           "extra": null
         },
         {
@@ -590,25 +590,25 @@
           "code": "P.07",
           "index": "Buffer and hot water tanks",
           "title": "Buffer and hot water tanks",
-          "deck": "Stainless steel inner vessel coolers in custom shapes.",
+          "deck": "Tanks with a stainless steel inner vessel in custom formats.",
           "image": "/images/plate-tank.webp",
           "alt": "Buffer and hot water tanks",
           "caption": "Fig. 7: Buffer and hot water tanks · REF P.07",
           "chips": [
-            "Aluminium"
+            "Stainless steel"
           ],
           "bullets": [
-            "High efficiency wire fin design (aluminium or copper)",
-            "Finning applied directly onto the tube, so it can be part of the fluid line",
-            "No intermediate joints required",
-            "Withstands high pressures (limited by the base tube)",
-            "Aluminium, plated carbon steel and stainless steel",
-            "Supplied straight or bent, end formed or plain tube"
+            "High efficiency coil (stainless steel or copper)",
+            "Connections built into the tank, with no adaptor parts",
+            "No intermediate joints",
+            "Withstands high working pressures",
+            "Stainless steel, vitrified steel and copper",
+            "Supplied vertical or horizontal"
           ],
           "quote": "Request a quote for this product",
           "application": "Buffer and hot water tanks",
           "extra": {
-            "label": "See automotive tubes",
+            "label": "See tanks",
             "href": "/automotive/"
           }
         },
