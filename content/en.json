@@ -732,67 +732,67 @@
     "finTube": {
       "meta": {
         "title": "Collectors",
-        "description": "Internal and external extended surfaces manufactured in-house by Solaz Servicio, a division of Solaz Energía S.L."
+        "description": "Solar thermal collectors and absorbers manufactured in-house by Solaz Servicio, a division of Solaz Energía S.L."
       },
       "crumb": "Collectors",
-      "title": "Heat transfer: internal and external extended surfaces",
-      "lede": "All Solaz finned tubes are manufactured in-house by Solaz Servicio, a division of Solaz Energía S.L.",
-      "kicker": "01 / Tube range",
-      "heading": "External fins and internal inserts",
-      "deck": "A range of high performance internal and external surfaces which, when combined, provide a high performance cooling solution.",
+      "title": "Heat transfer: internal and external surfaces",
+      "lede": "All Solaz collectors are manufactured in-house by Solaz Servicio, a division of Solaz Energía S.L.",
+      "kicker": "01 / Range",
+      "heading": "Absorbers and insulation",
+      "deck": "A range of high performance internal and external surfaces which, when combined, provide an efficient solar solution.",
       "tubes": [
         {
           "code": "T.01",
-          "title": "G-fin tube",
+          "title": "Flat plate collector",
           "image": "/images/g-finned-tube.webp",
-          "alt": "G-fin tube",
-          "body": "High conductivity fin tube for elevated temperature applications. A helical groove is formed in the tube surface, and the metal raised each side is peened back into the fin to grip it securely, giving high heat transfer and a secure mechanical bond."
+          "alt": "Flat plate collector",
+          "body": "High conductivity collector for elevated temperature applications. The selective absorber is bonded to a grid of copper tubes, giving high heat transfer and a secure mechanical bond."
         },
         {
           "code": "T.02",
-          "title": "L-fin tube",
+          "title": "Evacuated tube collector",
           "image": "/images/l-finned-tube.webp",
-          "alt": "L-fin tube",
+          "alt": "Evacuated tube collector",
           "body": "[[CLIENT TO CONFIRM]] description (not published on the current site)"
         },
         {
           "code": "T.03",
-          "title": "LL-fin tube",
+          "title": "Heat pipe collector",
           "image": "/images/ll-finned-tube.webp",
-          "alt": "LL-fin tube",
+          "alt": "Heat pipe collector",
           "body": "[[CLIENT TO CONFIRM]] description (not published on the current site)"
         },
         {
           "code": "T.04",
-          "title": "KL-fin tube",
+          "title": "Pool collector",
           "image": "/images/kl-finned-tube.webp",
-          "alt": "KL-fin tube",
+          "alt": "Pool collector",
           "body": "[[CLIENT TO CONFIRM]] description (not published on the current site)"
         },
         {
           "code": "T.05",
-          "title": "Wire finned tube",
+          "title": "High temperature collector",
           "image": "/images/wire-wound-tube.webp",
-          "alt": "Wire finned tube",
+          "alt": "High temperature collector",
           "body": "[[CLIENT TO CONFIRM]] description (not published on the current site)"
         },
         {
           "code": "T.06",
-          "title": "Crinkle fin",
+          "title": "Finned absorber",
           "image": "/images/crinkle-fin-tube.webp",
-          "alt": "Crinkle fin tube",
+          "alt": "Absorber detail",
           "body": "[[CLIENT TO CONFIRM]] description (not published on the current site)"
         },
         {
           "code": "T.07",
-          "title": "Tube insert turbulator",
+          "title": "Internal turbulator",
           "image": "/images/turbulator-inserts.webp",
-          "alt": "Tube insert turbulator",
+          "alt": "Internal turbulator",
           "body": "[[CLIENT TO CONFIRM]] description (not published on the current site)"
         }
       ],
       "tflKicker": "02 / Solaz Servicio",
-      "tflTitle": "Finned tubes made in-house",
+      "tflTitle": "Collectors made in-house",
       "tflBody": "All surfaces have been extensively tested in-house, and the resulting data, combined with bespoke thermal design software, ensures the optimum design can be achieved every time.",
       "tflAlt": "Solaz Servicio"
     },
