@@ -924,7 +924,7 @@
     "manufacturing": {
       "meta": {
         "title": "Manufacturing",
-        "description": "Precision manufacturing in-house at the Málaga factory: CNC machining, tube finning, fabrication, testing, welding and fan assembly."
+        "description": "Precision manufacturing in-house at the Málaga factory: CNC machining, collector manufacturing, fabrication, testing, welding and pump station assembly."
       },
       "crumb": "Manufacturing",
       "title": "Precision manufacturing in-house",
@@ -951,8 +951,8 @@
         },
         {
           "code": "M.02",
-          "title": "Tube finning and inserting",
-          "body": "Finned tubes made in-house by Solaz Servicio.",
+          "title": "Collector manufacturing",
+          "body": "Solar collectors made in-house by Solaz Servicio.",
           "href": "/fin-tube/"
         },
         {
@@ -968,7 +968,7 @@
         {
           "code": "M.05",
           "title": "Testing",
-          "body": "Air under water tests, hydrotests and oil flushing."
+          "body": "Leak tests, hydrostatic tests and system flushing."
         },
         {
           "code": "M.06",
@@ -977,8 +977,8 @@
         },
         {
           "code": "M.07",
-          "title": "Fan and motor assembly",
-          "body": "Fan and motor assembly, with fan run testing to confirm cooling performance."
+          "title": "Pump station assembly",
+          "body": "Pump station assembly, with run testing to confirm performance."
         }
       ]
     },
